@@ -1,0 +1,123 @@
+[
+  {
+    "type": "recipe",
+    "title": "Big and Juicy Wagyu Beef Cheeseburger",
+    "tags": [
+      {
+        "iconName": "timer",
+        "label": "30 Minutes"
+      },
+      {
+        "iconName": "fork-knife",
+        "label": "Chicken"
+      }
+    ],
+    "imgSrc": "/src/assets/images/recipes/1.jpg",
+    "isLiked": true
+  },
+  {
+    "type": "recipe",
+    "title": "Big and Juicy Wagyu Beef Cheeseburger",
+    "tags": [
+      {
+        "iconName": "timer",
+        "label": "30 Minutes"
+      },
+      {
+        "iconName": "fork-knife",
+        "label": "Chicken"
+      }
+    ],
+    "imgSrc": "/src/assets/images/recipes/2.jpg"
+  },
+  {
+    "type": "recipe",
+    "title": "Big and Juicy Wagyu Beef Cheeseburger",
+    "tags": [
+      {
+        "iconName": "timer",
+        "label": "30 Minutes"
+      },
+      {
+        "iconName": "fork-knife",
+        "label": "Chicken"
+      }
+    ],
+    "imgSrc": "/src/assets/images/recipes/3.jpg"
+  },
+  {
+    "type": "recipe",
+    "title": "Big and Juicy Wagyu Beef Cheeseburger",
+    "tags": [
+      {
+        "iconName": "timer",
+        "label": "30 Minutes"
+      },
+      {
+        "iconName": "fork-knife",
+        "label": "Chicken"
+      }
+    ],
+    "imgSrc": "/src/assets/images/recipes/4.jpg"
+  },
+  {
+    "type": "recipe",
+    "title": "Big and Juicy Wagyu Beef Cheeseburger",
+    "tags": [
+      {
+        "iconName": "timer",
+        "label": "30 Minutes"
+      },
+      {
+        "iconName": "fork-knife",
+        "label": "Chicken"
+      }
+    ],
+    "imgSrc": "/src/assets/images/recipes/5.jpg"
+  },
+  {
+    "type": "recipe",
+    "title": "Big and Juicy Wagyu Beef Cheeseburger",
+    "tags": [
+      {
+        "iconName": "timer",
+        "label": "30 Minutes"
+      },
+      {
+        "iconName": "fork-knife",
+        "label": "Chicken"
+      }
+    ],
+    "imgSrc": "/src/assets/images/recipes/7.jpg"
+  },
+  {
+    "type": "recipe",
+    "title": "Big and Juicy Wagyu Beef Cheeseburger",
+    "tags": [
+      {
+        "iconName": "timer",
+        "label": "30 Minutes"
+      },
+      {
+        "iconName": "fork-knife",
+        "label": "Chicken"
+      }
+    ],
+    "imgSrc": "/src/assets/images/recipes/8.jpg"
+  },
+  {
+    "type": "recipe",
+    "title": "Big and Juicy Wagyu Beef Cheeseburger",
+    "tags": [
+      {
+        "iconName": "timer",
+        "label": "30 Minutes"
+      },
+      {
+        "iconName": "fork-knife",
+        "label": "Chicken"
+      }
+    ],
+    "imgSrc": "/src/assets/images/recipes/8.jpg"
+  }
+]

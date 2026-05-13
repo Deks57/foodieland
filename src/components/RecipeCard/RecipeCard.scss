@@ -1,0 +1,70 @@
+.recipe-card {
+  --recipeCardImageMarginBottom: 24px;
+  --recipeCardTitleMarginBottom: 24px;
+  --recipeCardPadding: 16px 16px 32px;
+  --recipeCardBgImg: var(--gradient);
+  --recipeCardLikeButtonOffset: 36px;
+
+  position: relative;
+
+  &--transparent {
+    --recipeCardImageMarginBottom: 16px;
+    --recipeCardBgImg: none;
+    --recipeCardPadding: 0;
+    --recipeCardLikeButtonOffset: 16px;
+  }
+
+  &__link {
+    display: flex;
+    flex-direction: column;
+    padding: var(--recipeCardPadding);
+    background-image: var(--recipeCardBgImg);
+    border-radius: var(--border-radius);
+  }
+
+  &__image {
+    border-radius: calc(var(--border-radius) / 3 * 2);
+    width: 100%;
+
+    &:not(:last-child) {
+      margin-bottom: var(--recipeCardImageMarginBottom);
+    }
+  }
+
+  &__title {
+    margin-bottom: var(--recipeCardTitleMarginBottom);
+  }
+
+  &__tags {
+    color: initial;
+  }
+
+  &__like-button {
+    @include flex-center(true);
+
+    position: absolute;
+    top: var(--recipeCardLikeButtonOffset);
+    right: var(--recipeCardLikeButtonOffset);
+    width: 48px;
+    padding: 0;
+    color: var(--color-grey-alt);
+    aspect-ratio: 1;
+    background-color: var(--color-white);
+    border: 3px solid transparent;
+    border-radius: 50%;
+
+    @include hover {
+      border-color: var(--color-accent);
+    }
+
+    &.is-liked {
+      color: var(--color-accent);
+
+      svg {
+        filter: drop-shadow(
+          0 5px 10px color-mix(in srgb, currentColor 20%, transparent)
+        );
+      }
+    }
+  }
+}

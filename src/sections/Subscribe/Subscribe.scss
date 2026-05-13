@@ -1,0 +1,72 @@
+.subscribe {
+  padding-block: var(--section-padding-y);
+  &__inner {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 80px;
+    text-align: center;
+    background: url('@/assets/images/subscribe-bg.png') 50% 100%/100% no-repeat
+      var(--color-brand);
+    border-radius: var(--border-radius-m);
+
+    @include mobile {
+      padding: 20px 20px 60px;
+    }
+  }
+
+  &__title {
+    &:not(:last-child) {
+      margin-bottom: 24px;
+    }
+  }
+
+  &__description {
+    max-width: 620px;
+
+    &:not(:last-child) {
+      margin-bottom: fluid(64, 24);
+    }
+  }
+
+  &__form {
+    display: flex;
+    justify-content: space-between;
+    max-width: 480px;
+    width: 100%;
+
+    @include mobile-above {
+      padding: 10px;
+      border-radius: 24px;
+      border: 2px solid transparent;
+      background-color: var(--color-white);
+    }
+
+    @include mobile {
+      flex-direction: column;
+      row-gap: 10px;
+    }
+
+    &:has(.subscribe__input:focus) {
+      border-color: var(--color-black);
+    }
+  }
+
+  &__input {
+    padding-inline: 22px;
+    min-height: 60px;
+    border-radius: var(--border-radius-s);
+    border: none;
+    width: 100%;
+    font-size: 14px;
+    font-weight: 500;
+
+    &::placeholder {
+      color: var(--color-gray-400);
+    }
+
+    &:focus-visible {
+      outline: none;
+    }
+  }
+}
